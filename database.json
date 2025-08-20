@@ -1,0 +1,18 @@
+{
+  "produtos": [
+    {
+      "nome": "Auxílio de Mira",
+      "descricao": "Melhore sua mira no jogo 🔫",
+      "preco": 3.78,
+      "estoque": 3,
+      "imagem": "https://link-da-imagem.com/produto.png"
+    },
+    {
+      "nome": "Skin Exclusiva",
+      "descricao": "Pacote de skins raras 🎭",
+      "preco": 10.00,
+      "estoque": 5,
+      "imagem": "https://link-da-imagem.com/skin.png"
+    }
+  ]
+}
